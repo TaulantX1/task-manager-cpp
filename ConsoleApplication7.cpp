@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <fstream>
 #include <vector>
@@ -19,7 +18,7 @@ struct Task {
 bool saveTasks(const string& filename,
     const vector<Task>& tasks) {
 
-    ofstream file(filename);
+    ofstream file(filename); 
 
     if (!file.is_open()) {
         cout << "Gabim gjate hapjes se skedarit!\n";
@@ -198,4 +197,3 @@ int main() {
     } while (choice != 0);
 
     return 0;
-}
